@@ -7,6 +7,7 @@ Expected json:
 
 Get /activities:
 
+```json
 {
 "user_id": " ",
 "user_name": " ",
@@ -27,17 +28,17 @@ Get /activities:
 ]
 
 }
-
+```
 Post /activities
-
+```json
 {
   "user_id": 3,
   "act_title": "Push Ups",
   "act_description": "My target is 200 push ups a day"
 }
-
+```
 Get /activities/{"id"}
-
+```json
 {
   "user_id": 2,
   "act_id": 23,
@@ -62,3 +63,4 @@ Get /activities/{"id"}
     },
   ]
 }
+```
